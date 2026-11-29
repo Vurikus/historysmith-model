@@ -46,7 +46,7 @@
     "attributes": ["Attribute"],
     "waterProduction": "non-negative integer - passive water supply per turn",
     "waterConsumption": "non-negative integer - passive water demand per turn",
-    "productPreservation": [{"product": "key - product model name", "percent": "integer from 0 to 100 - share of remaining stock kept at end of turn"}],
+    "productPreservation": [{"modelName": "key - product model name", "volume": "positive integer - goods units protected from spoilage per turn"}],
     "production": ,
     "residentSlots": "integer >= 0 - capacity for residents placed in the building",
     "housing": "integer",

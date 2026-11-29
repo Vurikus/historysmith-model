@@ -89,7 +89,8 @@
     "transportable": true,
     "consumeStrategy": "WAREHOUSE",
     "properties": [
-      "goesToFood"
+      "goesToFood",
+      "perishable"
     ],
     "climateSensitive": false,
     "terrainSensitive": false,

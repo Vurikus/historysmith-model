@@ -908,7 +908,7 @@
     "waterConsumption": 0,
     "productPreservation": [
       {
-        "modelName": "meet",
+        "modelName": "meat",
         "volume": 100
       }]
   },
