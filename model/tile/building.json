@@ -14,7 +14,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "pasture",
@@ -32,6 +33,7 @@
     "requiredResources": [],
     "waterProduction": 0,
     "waterConsumption": 0,
+    "productPreservation": [],
     "production": {
       "type": "EXTRACTION",
       "input": [
@@ -65,7 +67,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "cultivateField",
@@ -82,7 +85,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "vineyardField",
@@ -99,7 +103,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "headquarters",
@@ -116,7 +121,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "quarry",
@@ -133,7 +139,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "quarryElevator",
@@ -155,7 +162,8 @@
     ],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "mineAdit",
@@ -173,6 +181,7 @@
     "requiredResources": [],
     "waterProduction": 0,
     "waterConsumption": 0,
+    "productPreservation": [],
     "production": {
       "type": "EXTRACTION",
       "input": [
@@ -205,7 +214,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "coffeeTrees",
@@ -222,7 +232,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "opiumField",
@@ -239,7 +250,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "spicesField",
@@ -256,7 +268,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "tobaccoField",
@@ -273,7 +286,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "teaField",
@@ -290,7 +304,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "harborPear",
@@ -307,7 +322,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "breakwater",
@@ -329,7 +345,8 @@
     ],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "shipyard",
@@ -351,7 +368,8 @@
     ],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "lighthouse",
@@ -373,7 +391,8 @@
     ],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "forrestEdge",
@@ -391,6 +410,7 @@
     "requiredResources": [],
     "waterProduction": 0,
     "waterConsumption": 0,
+    "productPreservation": [],
     "production": {
       "type": "EXTRACTION",
       "input": [
@@ -424,7 +444,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "plainSea",
@@ -441,7 +462,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "plainHill",
@@ -458,7 +480,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "plainMountain",
@@ -475,7 +498,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "plainVolcano",
@@ -492,7 +516,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "riverbed",
@@ -509,7 +534,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "lake",
@@ -526,7 +552,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "island",
@@ -543,7 +570,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "marsh",
@@ -560,7 +588,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "dune",
@@ -577,7 +606,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "reef",
@@ -594,7 +624,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "iceberg",
@@ -611,7 +642,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "rock",
@@ -628,7 +660,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "totemCircle",
@@ -645,7 +678,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "sacredFire",
@@ -662,7 +696,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "musicianHut",
@@ -679,7 +714,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "jewelerShop",
@@ -696,7 +732,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "burial",
@@ -713,7 +750,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "altar",
@@ -730,7 +768,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "lumberjackCamp",
@@ -747,7 +786,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "fishery",
@@ -764,7 +804,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "carpenterWorkshop",
@@ -781,7 +822,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "musicalGarden",
@@ -807,7 +849,8 @@
     ],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "tailorWorkshop",
@@ -825,6 +868,7 @@
     "requiredResources": [],
     "waterProduction": 0,
     "waterConsumption": 0,
+    "productPreservation": [],
     "production": {
       "type": "RECIPE",
       "input": [
@@ -861,7 +905,12 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": [
+      {
+        "modelName": "meet",
+        "volume": 100
+      }]
   },
   {
     "modelName": "winery",
@@ -883,7 +932,8 @@
     ],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "bakerShop",
@@ -900,7 +950,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "tavern",
@@ -922,7 +973,8 @@
     ],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "thermopoly",
@@ -944,7 +996,8 @@
     ],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "potteryWorkshop",
@@ -961,7 +1014,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "huntingCamp",
@@ -978,7 +1032,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "herbalistHut",
@@ -1000,7 +1055,8 @@
     ],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "tribalCommunityMainHouse",
@@ -1017,7 +1073,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "nomadSettlementMainHouse",
@@ -1034,7 +1091,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "settlementMainHouse",
@@ -1051,7 +1109,8 @@
     "requiredStatePoints": [],
     "requiredResources": [],
     "waterProduction": 0,
-    "waterConsumption": 0
+    "waterConsumption": 0,
+    "productPreservation": []
   },
   {
     "modelName": "draftAnimalYard",
@@ -1069,6 +1128,7 @@
     "requiredResources": [],
     "waterProduction": 0,
     "waterConsumption": 0,
+    "productPreservation": [],
     "production": {
       "type": "EXTRACTION",
       "input": [
@@ -1102,6 +1162,7 @@
     "requiredResources": [],
     "waterProduction": 0,
     "waterConsumption": 0,
+    "productPreservation": [],
     "production": {
       "type": "SERVICE",
       "input": [

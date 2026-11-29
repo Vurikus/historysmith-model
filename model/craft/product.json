@@ -198,6 +198,11 @@
         "modelType": "CraftProperty",
         "modelName": "goesToFood",
         "volume": 1
+      },
+      {
+        "modelType": "CraftProperty",
+        "modelName": "perishable",
+        "volume": 1
       }
     ],
     "climates": null,
