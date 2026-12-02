@@ -18,6 +18,7 @@ import "proto/action/build_building_purpose_player_action.proto";
 import "proto/action/cancel_construction_player_action.proto";
 import "proto/action/demolish_construction_purpose_player_action.proto";
 import "proto/action/invest_managerial_point_player_action.proto";
+import "proto/action/transfer_order_player_action.proto";
 
 message ActionRequestProto {
   oneof payload {
@@ -34,5 +35,6 @@ message ActionRequestProto {
     proto.action.CancelConstructionPlayerActionProto cancel_construction = 11;                         // Отмена активного строительства с частичным возвратом стоимости заказа
     proto.action.DemolishConstructionPurposePlayerActionProto demolish_construction_purpose = 12;      // Запрос сноса улучшения или здания до дефолтного
     proto.action.InvestManagerialPointPlayerActionProto invest_managerial_point = 13;                  // Вложение управленческих очков в активное строительство
+    proto.action.TransferOrderPlayerActionProto transfer_order = 14;                                   // Заказ на перевозку товаров между клетками
   }
 }

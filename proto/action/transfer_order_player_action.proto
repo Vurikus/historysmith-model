@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+package proto.action;
+
+option java_multiple_files = true;
+option java_outer_classname = "TransferOrderPlayerActionProtoOuter";
+
+// Заказ на перевозку товаров между двумя клетками. Сервер сам выбирает самый дешёвый маршрут, а лимит цены
+// за одну единицу объёма защищает игрока от неожиданно дорогой перевозки. Нехватка товара или денег в казне
+// не отклоняет заказ: доставляется то, что оплачивается и есть на клетке отправления
+message TransferOrderPlayerActionProto {
+  string source_tile_id = 1;                                   // UUID клетки, откуда забирают товары
+  string destination_tile_id = 2;                              // UUID клетки, куда доставляют товары
+  repeated TransferOrderProductVolumeProto product_volumes = 3; // Товары и их объёмы
+  int32 max_budget_per_one_volume = 4;                         // Лимит цены перевозки одной единицы объёма, деньги; 0 допустим для бесплатного маршрута
+}
+
+// Позиция заказа: товар и его объём
+message TransferOrderProductVolumeProto {
+  string model_name = 1;                                       // Имя модели товара
+  int32 volume = 2;                                            // Объём товара, единицы склада; больше нуля
+}
