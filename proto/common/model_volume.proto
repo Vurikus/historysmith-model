@@ -3,7 +3,7 @@ syntax = "proto3";
 package proto.common;
 
 option java_multiple_files = true;
-option java_outer_classname = "ModelVolumeOuter";
+option java_outer_classname = "ModelVolumeProtoOuter";
 
 // Переиспользуемый объём модели: имя модели и количество в единицах объёма.
 // Подходит для любых сущностей с моделью и объёмом
