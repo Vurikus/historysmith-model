@@ -5,5 +5,11 @@ package proto.envelop;
 option java_multiple_files = true;
 option java_outer_classname = "ActionResponseProtoOuter";
 
+import "proto/action/transfer_order_result.proto";
+
+// Подтверждение действия; действия без собственного результата возвращают пустое сообщение.
 message ActionResponseProto {
+  oneof payload {
+    proto.action.TransferOrderResultProto transfer_order = 1; // Результат перевозки передаётся всегда при успехе, в том числе при нулевой доставке
+  }
 }

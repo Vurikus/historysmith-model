@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package proto.action;
+
+option java_multiple_files = true;
+option java_outer_classname = "TransferOrderResultProtoOuter";
+
+import "proto/action/transfer_order_player_action.proto";
+
+// Фактический результат одного заказа на перевозку, включая частичную и нулевую доставку.
+message TransferOrderResultProto {
+  string source_tile_id = 1; // UUID клетки отправления
+  string destination_tile_id = 2; // UUID клетки назначения
+  repeated TransferOrderProductVolumeProto transfer_product_volumes = 3; // Доставленные позиции в порядке исполнения, объёмы в единицах склада; при нулевой доставке список пуст
+  int32 total_transfer_price = 4; // Фактически списанные деньги за весь заказ, от 0; 0 означает отсутствие расходов
+}
