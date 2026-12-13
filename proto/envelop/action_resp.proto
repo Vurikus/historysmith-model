@@ -7,9 +7,15 @@ option java_outer_classname = "ActionResponseProtoOuter";
 
 import "proto/action/transfer_order_result.proto";
 
-// Подтверждение действия; действия без собственного результата возвращают пустое сообщение.
+import "proto/action/construction_started_result.proto";
+import "proto/action/invest_managerial_point_result.proto";
+import "proto/action/cancel_construction_result.proto";
+
 message ActionResponseProto {
   oneof payload {
     proto.action.TransferOrderResultProto transfer_order = 1; // Результат перевозки передаётся всегда при успехе, в том числе при нулевой доставке
+    proto.action.ConstructionStartedResultProto construction_started = 2; // Начат процесс строительства или сноса
+    proto.action.InvestManagerialPointResultProto invest_managerial_point = 3; // Итог вложения управленческих очков
+    proto.action.CancelConstructionResultProto cancel_construction = 4; // Итог отмены строительства
   }
 }

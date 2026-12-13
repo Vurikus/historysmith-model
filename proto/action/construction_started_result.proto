@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+package proto.action;
+
+option java_multiple_files = true;
+option java_outer_classname = "ConstructionStartedResultProtoOuter";
+
+// Идентификатор созданного процесса строительства или сноса.
+message ConstructionStartedResultProto {
+  string construction_id = 1; // UUID процесса; будущая постройка получает другой UUID
+}

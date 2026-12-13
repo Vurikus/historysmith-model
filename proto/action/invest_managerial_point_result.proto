@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package proto.action;
+
+option java_multiple_files = true;
+option java_outer_classname = "InvestManagerialPointResultProtoOuter";
+
+// Зафиксированный итог вложения управленческих очков.
+message InvestManagerialPointResultProto {
+  string construction_id = 1; // UUID процесса строительства
+  int32 spent_points = 2; // Списано управленческих очков, больше нуля
+  int32 remaining_points = 3; // Осталось управленческих очков; ноль означает завершение строительства
+  repeated string created_object_ids = 4; // UUID созданной постройки и её зданий; пусто до завершения
+}

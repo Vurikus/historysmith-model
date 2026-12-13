@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package proto.action;
+
+option java_multiple_files = true;
+option java_outer_classname = "CancelConstructionResultProtoOuter";
+
+import "proto/common/model_volume.proto";
+
+// Фактический возврат при отмене строительства с учётом пределов накопления.
+message CancelConstructionResultProto {
+  string construction_id = 1; // UUID отменённого процесса
+  string tile_id = 2; // UUID клетки, на которую возвращены товары
+  repeated proto.common.ModelVolume refunded_products = 3; // Начисленные товары в единицах склада; нулевые позиции отсутствуют
+  repeated proto.common.ModelVolume refunded_state_points = 4; // Начисленные очки государства в единицах соответствующей модели
+}
