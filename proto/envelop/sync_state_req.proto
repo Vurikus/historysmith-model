@@ -9,6 +9,7 @@ import "proto/syncstate/filter/filter_id.proto";
 import "proto/syncstate/filter/filter_feature.proto";
 import "proto/syncstate/filter/filter_version.proto";
 import "proto/syncstate/filter/filter_secretary.proto";
+import "proto/syncstate/filter/filter_product_store.proto";
 
 // Мессадж для синхронизации состояния игровой партии на клиенте. Мессадж идет только со стороны клиента.
 // Способ отбора объектов задаётся фильтром; тип объекта передаётся только там, где он нужен для проверки запроса.
@@ -18,5 +19,6 @@ message SyncStateRequestProto {
     proto.syncstate.filter.FilterFeatureProto filter_feature = 2;                        // Улучшение по расположению на микроклетке
     proto.syncstate.filter.FilterVersionProto filter_version = 3;                        // Сверка версий объектов любых типов
     proto.syncstate.filter.FilterSecretaryProto filter_secretary = 4;                    // Сверка версий секретарей цивилизаций
+    proto.syncstate.filter.FilterProductStoreProto filter_product_store = 5;              // Один склад по клетке и версии
   }
 }

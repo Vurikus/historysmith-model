@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package proto.syncstate;
+
+option java_multiple_files = true;
+option java_outer_classname = "ProductStoreProtoOuter";
+
+import "proto/common/model_volume.proto";
+
+// Полный снимок склада одной клетки. Пустой список означает пустой склад.
+message ProductStoreProto {
+  string tile_id = 1;                       // UUID клетки склада
+  int64 version = 2;                        // Серверная версия склада, начиная с нуля
+  repeated proto.common.ModelVolume products = 3; // Все положительные остатки, одна запись на товар
+}

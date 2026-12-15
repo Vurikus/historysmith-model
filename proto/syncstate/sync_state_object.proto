@@ -13,6 +13,7 @@ import "proto/syncstate/civilization.proto";
 import "proto/syncstate/tile.proto";
 import "proto/syncstate/world.proto";
 import "proto/syncstate/state_point_secretary.proto";
+import "proto/syncstate/product_store.proto";
 
 // Один синхронизируемый игровой объект или секретарь цивилизации. Версия хранится внутри каждого объекта.
 message SyncStateObjectProto {
@@ -25,5 +26,6 @@ message SyncStateObjectProto {
     proto.syncstate.WorldProto world = 6;
     proto.syncstate.StatePointSecretaryProto state_point_secretary = 7;     // Секретарь очков государства цивилизации
     proto.syncstate.ConstructionSecretaryProto construction_secretary = 8;  // Секретарь активных строительств цивилизации
+    proto.syncstate.ProductStoreProto product_store = 9;                    // Полный снимок склада клетки
   }
 }
