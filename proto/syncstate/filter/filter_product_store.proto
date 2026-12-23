@@ -5,8 +5,10 @@ package proto.syncstate.filter;
 option java_multiple_files = true;
 option java_outer_classname = "FilterProductStoreProtoOuter";
 
-// Сверка одного склада. При совпадении версий ответом служит SuccessResponseProto.
-// При расхождении сервер возвращает один полный ProductStoreProto в sync_objects.
+// Сверка одного склада. При совпадении версий сервер возвращает UUID клетки в already_sync_ids.
+// При расхождении версий или запросе версии -1 в sync_objects приходит один полный ProductStoreProto,
+// в том числе для пустого склада. Если клетки нет, её UUID приходит в nonexistent_ids.
+// При отсутствии доступа сервер возвращает ошибку.
 message FilterProductStoreProto {
   string tile_id = 1; // UUID клетки склада
   int64 version = 2;  // Версия последнего снимка склада, -1 запрашивает полный снимок без сравнения
