@@ -12,6 +12,7 @@ import "proto/gameinfo/grid_request.proto";
 import "proto/gameinfo/player_list_request.proto";
 import "proto/gameinfo/civilization_lock_request.proto";
 import "proto/gameinfo/player_status_request.proto";
+import "proto/gameinfo/world_products_request.proto";
 
 // Действия и запросы информации, относящиеся к самой игре (партии), а не к внутреннему игровому состоянию.
 // Создание партии идёт по REST, остальное — по websocket сессии
@@ -24,5 +25,6 @@ message GameRequestProto {
     proto.gameinfo.PlayerListRequestProto player_list_request = 5;                 // Сводка по цивилизациям партии сессии
     proto.gameinfo.CivilizationLockRequestProto civilization_lock_request = 6;     // Лок цивилизации за игроком на время загрузки
     proto.gameinfo.PlayerStatusRequestProto player_status_request = 7;             // Статус игрока в партии сессии
+    proto.gameinfo.WorldProductsRequestProto world_products_request = 8;           // Товары и матрица переработки мира партии сессии
   }
 }

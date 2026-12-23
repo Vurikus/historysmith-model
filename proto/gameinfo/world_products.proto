@@ -1,0 +1,36 @@
+syntax = "proto3";
+
+package proto.gameinfo;
+
+option java_multiple_files = true;
+option java_outer_classname = "WorldProductsProtoOuter";
+
+import "proto/common/model_volume.proto";
+
+// Товары конкретного мира и матрица переработки свойств в товары
+message WorldProductsProto {
+  repeated WorldProductProto products = 1;              // Все товары мира, включая сгенерированные
+  WorldProductMatrixProto product_matrix = 2;           // Матрица переработки мира; поле всегда задано
+}
+
+// Товар мира со всеми ссылками на общие модели по имени модели
+message WorldProductProto {
+  string model_name = 1;                               // Уникальное имя модели товара в мире
+  string display_name = 2;                             // Отображаемое название как есть, включая ключ локализации
+  string category_model_name = 3;                      // Имя модели категории товара
+  repeated string climate_model_names = 4;             // Имена моделей климатов; пустой список у нечувствительной категории
+  repeated string terrain_model_names = 5;             // Имена моделей типов почвы; пустой список у нечувствительной категории
+  repeated proto.common.ModelVolume properties = 6;    // Свойства товара; model_name — свойство, volume — его объём в одной единице товара
+}
+
+// Матрица переработки: список категорий и правила «свойство → выходной товар»
+message WorldProductMatrixProto {
+  repeated string category_model_names = 1;            // Имена моделей категорий, доступных матрице
+  repeated WorldProductMatrixEntryProto entries = 2;   // Правила по свойствам
+}
+
+// Правило переработки свойства в товар
+message WorldProductMatrixEntryProto {
+  string property_model_name = 1;                      // Имя модели свойства
+  proto.common.ModelVolume output = 2;                 // Выходной товар: model_name — товар, volume — объём товара на одну единицу свойства
+}
