@@ -16,7 +16,7 @@ message WorldProductsProto {
 // Товар мира со всеми ссылками на общие модели по имени модели
 message WorldProductProto {
   string model_name = 1;                               // Уникальное имя модели товара в мире
-  string display_name = 2;                             // Отображаемое название как есть, включая ключ локализации
+  string display_code_name = 2;                        // Код формирования отображаемого названия товара на клиенте
   string category_model_name = 3;                      // Имя модели категории товара
   repeated string climate_model_names = 4;             // Имена моделей климатов; пустой список у нечувствительной категории
   repeated string terrain_model_names = 5;             // Имена моделей типов почвы; пустой список у нечувствительной категории
